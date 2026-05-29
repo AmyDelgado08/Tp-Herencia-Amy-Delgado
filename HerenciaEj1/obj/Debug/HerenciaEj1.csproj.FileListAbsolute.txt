@@ -1,0 +1,7 @@
+C:\Users\alumno.ET26\source\repos\AmyDelgado\HerenciaEj1\bin\Debug\HerenciaEj1.exe.config
+C:\Users\alumno.ET26\source\repos\AmyDelgado\HerenciaEj1\bin\Debug\HerenciaEj1.exe
+C:\Users\alumno.ET26\source\repos\AmyDelgado\HerenciaEj1\bin\Debug\HerenciaEj1.pdb
+C:\Users\alumno.ET26\source\repos\AmyDelgado\HerenciaEj1\obj\Debug\HerenciaEj1.csproj.AssemblyReference.cache
+C:\Users\alumno.ET26\source\repos\AmyDelgado\HerenciaEj1\obj\Debug\HerenciaEj1.csproj.CoreCompileInputs.cache
+C:\Users\alumno.ET26\source\repos\AmyDelgado\HerenciaEj1\obj\Debug\HerenciaEj1.exe
+C:\Users\alumno.ET26\source\repos\AmyDelgado\HerenciaEj1\obj\Debug\HerenciaEj1.pdb
